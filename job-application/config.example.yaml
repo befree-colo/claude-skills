@@ -1,0 +1,28 @@
+# Copy to config.yaml (git-ignored) and fill in your own values.
+
+timezone: America/Denver
+
+jira:
+  site: your-site.atlassian.net      # cloudId is looked up from this
+  project: TODOS
+  start_date_field: customfield_10015  # the epic "Start date" field on your site
+  weekly_epic_purpose: ""            # optional, e.g. "for a weekly work search report"
+
+drive:
+  resumes_folder_id: ""              # optional; leave blank to search by name
+  resumes_folder_name: Resumes
+
+content:
+  repo: your-github-user/your-portfolio-repo
+  path: libs/content/content/
+
+resume:
+  full_name: Your Name
+  pages: 2
+
+fit:
+  out_of_scope: [part-time, adjunct, teaching, contract, temporary]
+  remote_country: US
+  local_areas: [Your City, Nearby City]
+  levels: [Senior, Staff, Principal, Distinguished, Lead, Architect]
+  min_base_salary_top: 150000
